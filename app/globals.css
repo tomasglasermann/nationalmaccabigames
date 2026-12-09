@@ -103,6 +103,11 @@ input,select,textarea{ font-family:inherit; }
 table{ width:100%; border-collapse:collapse; font-size:.86rem; }
 th,td{ text-align:left; padding:11px 14px; border-bottom:1px solid var(--line); white-space:nowrap; }
 th{ font-size:.68rem; letter-spacing:.08em; text-transform:uppercase; color:var(--muted); font-weight:800; background:#fafbfd; position:sticky; top:0; }
+th.th-sort{ cursor:pointer; user-select:none; white-space:nowrap; }
+th.th-sort:hover{ color:var(--navy); }
+th.th-sort.active{ color:var(--navy); }
+th.th-sort .sort-ind{ margin-left:5px; font-size:.62rem; opacity:.5; }
+th.th-sort.active .sort-ind{ opacity:1; color:var(--burgundy); }
 tbody tr:hover{ background:#fafbfd; }
 td.wrap, th.wrap{ white-space:normal; }
 

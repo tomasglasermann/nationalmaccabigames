@@ -137,6 +137,7 @@ function Registrations({ rows, setRows }) {
   const [query, setQuery] = useState('');
   const [sport, setSport] = useState('');
   const [status, setStatus] = useState('');
+  const [sort, setSort] = useState({ key: 'submitted', dir: 'desc' });
   const [open, setOpen] = useState(null);
 
   const sportsInData = useMemo(
@@ -154,6 +155,36 @@ function Registrations({ rows, setRows }) {
         .filter(Boolean).join(' ').toLowerCase().includes(q);
     });
   }, [rows, query, sport, status]);
+
+  const sortVal = (r, key) => {
+    switch (key) {
+      case 'athlete': return [r.participant_first_name, r.participant_last_name].filter(Boolean).join(' ').toLowerCase();
+      case 'sport': return (r.sport || '').toLowerCase();
+      case 'parent': return [r.parent1_first_name, r.parent1_last_name].filter(Boolean).join(' ').toLowerCase();
+      case 'email': return (r.parent1_email || '').toLowerCase();
+      case 'submitted': return new Date(r.created_at || 0).getTime() || 0;
+      case 'status': return (r.status || 'new').toLowerCase();
+      default: return '';
+    }
+  };
+  const sorted = useMemo(() => {
+    const arr = [...filtered];
+    arr.sort((a, b) => {
+      const va = sortVal(a, sort.key);
+      const vb = sortVal(b, sort.key);
+      let c;
+      if (typeof va === 'number' && typeof vb === 'number') c = va - vb;
+      else c = String(va).localeCompare(String(vb));
+      return sort.dir === 'asc' ? c : -c;
+    });
+    return arr;
+  }, [filtered, sort]);
+
+  function toggleSort(key) {
+    setSort((s) => (s.key === key
+      ? { key, dir: s.dir === 'asc' ? 'desc' : 'asc' }
+      : { key, dir: key === 'submitted' ? 'desc' : 'asc' }));
+  }
 
   async function setStatusFor(id, value) {
     setRows((prev) => prev.map((x) => (x.id === id ? { ...x, status: value } : x)));
@@ -205,7 +236,7 @@ function Registrations({ rows, setRows }) {
     ];
     const esc = (v) => '"' + String(v == null ? '' : v).replace(/"/g, '""') + '"';
     const lines = [cols.map((c) => esc(c[1])).join(',')];
-    filtered.forEach((r) => lines.push(cols.map((c) => esc(r[c[0]])).join(',')));
+    sorted.forEach((r) => lines.push(cols.map((c) => esc(r[c[0]])).join(',')));
     const blob = new Blob([lines.join('\n')], { type: 'text/csv' });
     const url = URL.createObjectURL(blob);
     const a = document.createElement('a');
@@ -236,9 +267,16 @@ function Registrations({ rows, setRows }) {
       ) : (
         <div className="table-wrap">
           <table>
-            <thead><tr><th>Athlete</th><th>Sport</th><th>Parent/Guardian</th><th>Email</th><th>Submitted</th><th>Status</th><th></th></tr></thead>
+            <thead><tr>
+              {[['athlete', 'Athlete'], ['sport', 'Sport'], ['parent', 'Parent/Guardian'], ['email', 'Email'], ['submitted', 'Submitted'], ['status', 'Status']].map(([key, label]) => (
+                <th key={key} className={`th-sort${sort.key === key ? ' active' : ''}`} onClick={() => toggleSort(key)} title="Sort">
+                  {label}<span className="sort-ind">{sort.key === key ? (sort.dir === 'asc' ? '▲' : '▼') : '↕'}</span>
+                </th>
+              ))}
+              <th></th>
+            </tr></thead>
             <tbody>
-              {filtered.map((r) => (
+              {sorted.map((r) => (
                 <tr key={r.id}>
                   <td>{fullName(r.participant_first_name, r.participant_last_name)}</td>
                   <td>{r.sport || '—'}</td>
