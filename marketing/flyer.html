@@ -1,0 +1,89 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@page{size:8.5in 11in;margin:0}
+:root{--navy:#0A2342;--navy-800:#081d38;--navy-900:#061527;--burg:#800020;--burg4:#b83a54;}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:816px;height:1056px;overflow:hidden}
+body{font-family:'Montserrat','Inter',sans-serif;color:#fff;position:relative;-webkit-print-color-adjust:exact;print-color-adjust:exact;
+ background:radial-gradient(700px 520px at 85% 0%, rgba(128,0,32,.6), transparent 60%),
+ radial-gradient(600px 500px at 0% 70%, rgba(28,58,102,.6), transparent 60%),
+ linear-gradient(165deg,var(--navy-800),var(--navy-900));}
+.stars{position:absolute;inset:0;opacity:.5;background-size:120px 104px;
+ background-image:url("data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='120'%20height='104'%3E%3Cg%20fill='none'%20stroke='%23ffffff'%20stroke-opacity='0.13'%20stroke-width='1.4'%20stroke-linejoin='round'%3E%3Cpolygon%20points='60,16 25,76 95,76'/%3E%3Cpolygon%20points='60,88 25,28 95,28'/%3E%3C/g%3E%3C/svg%3E");
+ -webkit-mask:linear-gradient(#000,rgba(0,0,0,.2) 60%)}
+.top{position:absolute;top:34px;left:48px;right:48px;display:flex;justify-content:space-between;align-items:center}
+.partners{display:flex;align-items:center;gap:18px}.partners img{height:34px}.partners .sep{width:1.5px;height:30px;background:rgba(255,255,255,.3)}
+.date{font-weight:800;font-size:13px;letter-spacing:.2em;text-transform:uppercase;color:#d6ddea}
+.hero{position:absolute;top:100px;left:48px;right:48px;display:flex;align-items:center;gap:22px}
+.crest{width:190px;flex:none;position:relative}.crest img{width:100%;position:relative;filter:drop-shadow(0 18px 30px rgba(0,0,0,.5))}
+.crest::before{content:"";position:absolute;inset:-35%;background:radial-gradient(circle,rgba(184,58,84,.55),transparent 60%)}
+.kicker{display:flex;align-items:center;gap:10px;color:var(--burg4);font-weight:800;font-size:14px;letter-spacing:.3em}
+.kicker i{display:inline-block;width:12px;height:5px;transform:skewX(-25deg);background:#fff}.kicker i.r{background:var(--burg4)}
+h1{margin-top:8px;font-weight:900;font-style:italic;font-size:92px;line-height:.88;letter-spacing:-.03em;text-transform:uppercase}
+h1 .nmb{color:transparent;-webkit-text-stroke:3px var(--burg4)}
+.sub{margin-top:12px;font-weight:900;font-style:italic;font-size:30px;text-transform:uppercase}.sub b{color:var(--burg4)}
+.photo{position:absolute;top:340px;left:0;right:0;height:230px;overflow:hidden}
+.photo img{width:100%;height:100%;object-fit:cover;object-position:center 35%;filter:saturate(1.05)}
+.photo::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(6,21,39,.55),transparent 30%,transparent 60%,rgba(6,21,39,.95))}
+.call{position:absolute;top:515px;left:48px;right:48px}
+.call h2{font-weight:900;font-style:italic;font-size:44px;line-height:.98;text-transform:uppercase;text-shadow:0 4px 18px rgba(0,0,0,.5)}
+.call h2 b{color:var(--burg4)}
+.call p{margin-top:10px;font-size:16.5px;font-weight:600;color:#dce2ee;max-width:640px;line-height:1.4}
+.stats{position:absolute;top:678px;left:48px;right:48px;display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.stat{border:1.5px solid rgba(255,255,255,.16);background:rgba(255,255,255,.06);border-radius:14px;padding:12px 8px;text-align:center}
+.stat .n{font-weight:900;font-style:italic;font-size:30px;line-height:1}.stat .l{margin-top:4px;font-weight:700;font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:#aeb9cc}
+.stat:nth-child(odd) .n{color:#fff}.stat:nth-child(even) .n{color:var(--burg4)}
+.sports{position:absolute;top:768px;left:48px;right:48px;display:flex;flex-wrap:wrap;gap:8px}
+.sports span{font-weight:800;font-size:11.5px;letter-spacing:.12em;text-transform:uppercase;padding:7px 14px;border-radius:999px;background:rgba(255,255,255,.08);border:1.5px solid rgba(255,255,255,.18)}
+.bottom{position:absolute;left:48px;right:48px;bottom:58px;display:flex;align-items:center;gap:24px;background:#fff;color:var(--navy);border-radius:20px;padding:18px 22px}
+.qr{width:120px;height:120px;flex:none}.qr img{width:100%;height:100%}
+.steps{flex:1}.steps h3{font-weight:900;font-style:italic;font-size:26px;text-transform:uppercase;line-height:1}
+.steps h3 b{color:var(--burg)}
+.steps ol{list-style:none;margin-top:10px;display:flex;gap:10px}
+.steps li{flex:1;font-size:11.5px;font-weight:600;line-height:1.3;color:#3b4a63}
+.steps li strong{display:block;color:var(--navy);font-weight:800;font-size:12.5px;text-transform:uppercase;letter-spacing:.04em}
+.steps li strong em{font-style:normal;color:var(--burg)}
+.contact{margin-top:10px;font-size:12px;font-weight:600;color:#3b4a63}.contact b{color:var(--navy)}
+.foot{position:absolute;left:48px;right:48px;bottom:22px;display:flex;justify-content:space-between;font-weight:900;font-style:italic;font-size:14px;letter-spacing:.05em;text-transform:uppercase}
+.foot span:last-child{color:var(--burg4)}
+.ribbon{position:absolute;left:0;right:0;bottom:0;height:8px;background:linear-gradient(90deg,var(--burg) 0 50%,#fff 50% 51.5%,var(--burg4) 51.5%)}
+</style></head><body>
+<div class="stars"></div>
+<div class="top">
+ <div class="partners"><img src="../public/assets/jccmaccabi-logo-white.webp"><span class="sep"></span><img src="../public/assets/marjcc-logo-white.webp"></div>
+ <div class="date">Austin, TX · July 25–30, 2027</div>
+</div>
+<div class="hero">
+ <div class="crest"><img src="../public/assets/nmb-logo-white.webp"></div>
+ <div>
+  <div class="kicker"><i></i><i class="r"></i>NORTH MIAMI BEACH<i class="r"></i><i></i></div>
+  <h1>Let's go<br><span class="nmb">NMB!</span></h1>
+  <div class="sub"><b>›</b> Road to Austin 2027</div>
+ </div>
+</div>
+<div class="photo"><img src="../public/assets/gallery/nmb-02.webp"></div>
+<div class="call">
+ <h2>Want to compete at the <b>JCC Maccabi Games?</b></h2>
+ <p>Join the North Miami Beach delegation and represent the Michael-Ann Russell JCC against teens from JCCs across North America and beyond.</p>
+</div>
+<div class="stats">
+ <div class="stat"><div class="n">13–17</div><div class="l">Ages</div></div>
+ <div class="stat"><div class="n">12</div><div class="l">Teams</div></div>
+ <div class="stat"><div class="n">80+</div><div class="l">JCCs</div></div>
+ <div class="stat"><div class="n">1992</div><div class="l">NMB since</div></div>
+</div>
+<div class="sports"><span>Soccer</span><span>Basketball</span><span>Tennis</span><span>Swimming</span><span>Football</span></div>
+<div class="bottom">
+ <div class="qr"><img src="qr-register.svg"></div>
+ <div class="steps">
+  <h3>Scan to <b>express interest</b></h3>
+  <ol>
+   <li><strong><em>1</em> · Sign up</strong>Fill out the interest form</li>
+   <li><strong><em>2</em> · Try out</strong>Show your skills to our coaches</li>
+   <li><strong><em>3</em> · Compete</strong>Train, gear up &amp; go to Austin</li>
+  </ol>
+  <div class="contact">nmbteam.vercel.app · Questions? <b>Tomas Glasermann</b>, Head of Delegation — tomasg@marjcc.org</div>
+ </div>
+</div>
+<div class="foot"><span>#NMBtoAustin</span><span>Let's go NMB!</span></div>
+<div class="ribbon"></div>
+</body></html>
