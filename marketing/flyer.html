@@ -1,0 +1,86 @@
+<!doctype html><html><head><meta charset="utf-8"><title>NMB · Road to Austin 2027 — Flyer</title><style>
+/* Letter size (8.5 x 11 in) at 96 px/in = 816 x 1056 */
+@page{size:8.5in 11in;margin:0}
+:root{--navy-800:#081d38;--navy-900:#061527;--burg:#800020;--burg4:#b83a54;--mist:#d6ddea}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:816px;height:1056px;overflow:hidden;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+body{font-family:'Inter',sans-serif;color:#fff;position:relative;
+ background:radial-gradient(640px 480px at 85% 0%, rgba(128,0,32,.55), transparent 60%),
+ radial-gradient(560px 460px at 0% 100%, rgba(28,58,102,.6), transparent 60%),
+ linear-gradient(165deg,var(--navy-800),var(--navy-900));}
+.stars{position:absolute;inset:0;opacity:.5;background-size:120px 104px;
+ background-image:url("data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='120'%20height='104'%3E%3Cg%20fill='none'%20stroke='%23ffffff'%20stroke-opacity='0.12'%20stroke-width='1.2'%20stroke-linejoin='round'%3E%3Cpolygon%20points='60,16 25,76 95,76'/%3E%3Cpolygon%20points='60,88 25,28 95,28'/%3E%3C/g%3E%3C/svg%3E");
+ -webkit-mask:linear-gradient(#000 0%,rgba(0,0,0,.3) 55%,#000 100%)}
+.wrap{position:absolute;inset:0;padding:0 56px;display:flex;flex-direction:column;align-items:center;text-align:center}
+.partners{margin-top:32px;display:flex;align-items:center;gap:24px;opacity:.9}
+.partners img{height:40px}.partners .sep{width:1.5px;height:34px;background:rgba(255,255,255,.3)}
+.crest{position:relative;margin-top:22px;width:200px}
+.crest img{width:100%;position:relative;filter:drop-shadow(0 18px 30px rgba(0,0,0,.55))}
+.crest::before{content:"";position:absolute;inset:-40%;background:radial-gradient(circle,rgba(184,58,84,.55),transparent 60%);filter:blur(8px)}
+.kicker{margin-top:20px;display:flex;align-items:center;gap:12px;color:var(--burg4);font-weight:800;font-size:15px;letter-spacing:.32em}
+.kicker i{display:inline-block;width:13px;height:5px;transform:skewX(-25deg);background:#fff}.kicker i.r{background:var(--burg4)}
+h1{margin-top:12px;font-weight:900;font-style:italic;font-size:96px;line-height:.9;letter-spacing:-.03em;text-transform:uppercase}
+h1 .nmb{color:transparent;-webkit-text-stroke:3px var(--burg4)}
+.sub{margin-top:14px;font-weight:900;font-style:italic;font-size:32px;text-transform:uppercase}
+.sub b{color:var(--burg4)}
+.tags{margin-top:18px;display:flex;justify-content:center;gap:10px}
+.tag{font-weight:800;font-size:13.5px;letter-spacing:.06em;text-transform:uppercase;padding:9px 16px;border-radius:999px;background:rgba(255,255,255,.08);border:1.5px solid rgba(255,255,255,.2)}
+.cta{margin-top:24px;font-weight:900;font-style:italic;font-size:40px;text-transform:uppercase;line-height:1}
+.cta2{margin-top:8px;font-size:17px;font-weight:600;color:var(--mist)}
+.sports{margin-top:18px;display:flex;justify-content:center;gap:8px;flex-wrap:wrap}
+.sport{font-weight:800;font-size:13px;letter-spacing:.1em;text-transform:uppercase;padding:8px 14px;border-radius:8px;background:rgba(128,0,32,.55);border:1.5px solid rgba(184,58,84,.8)}
+.bottom{margin-top:22px;width:100%;display:grid;grid-template-columns:1fr 250px;gap:26px;align-items:stretch;text-align:left}
+.steps{background:rgba(255,255,255,.06);border:1.5px solid rgba(255,255,255,.14);border-radius:18px;padding:20px 22px}
+.steps h3{font-weight:900;font-style:italic;font-size:19px;text-transform:uppercase;letter-spacing:.02em;margin-bottom:12px}
+.steps ol{list-style:none;display:flex;flex-direction:column;gap:9px}
+.steps li{display:flex;gap:12px;align-items:baseline;font-size:14px;color:var(--mist);line-height:1.35}
+.steps li b{color:#fff;font-weight:800}
+.steps li span.n{flex:none;width:24px;height:24px;border-radius:50%;background:var(--burg4);color:#fff;font-weight:900;font-size:12.5px;display:grid;place-items:center;transform:translateY(5px)}
+.qr{background:#fff;color:var(--navy-900);border-radius:18px;padding:18px;display:flex;flex-direction:column;align-items:center;text-align:center;box-shadow:0 16px 40px rgba(0,0,0,.35)}
+.qr .scan{font-weight:900;font-style:italic;font-size:20px;text-transform:uppercase;line-height:1}
+.qr .scan b{color:var(--burg)}
+.qr img{width:170px;height:170px;margin:12px 0 10px}
+.qr .url{font-weight:800;font-size:12.5px;letter-spacing:.02em;color:var(--burg)}
+.contact{position:absolute;left:56px;right:56px;bottom:44px;display:flex;justify-content:space-between;align-items:flex-end;font-size:12.5px;color:var(--mist);text-align:left}
+.contact b{display:block;color:#fff;font-weight:800;font-size:13px;letter-spacing:.08em;text-transform:uppercase;margin-bottom:3px}
+.contact .tagline{text-align:right;font-weight:900;font-style:italic;font-size:20px;text-transform:uppercase;color:#fff;letter-spacing:.03em}
+.contact .tagline span{color:var(--burg4)}
+.ribbon{position:absolute;left:0;right:0;bottom:0;height:10px;background:linear-gradient(90deg,var(--burg) 0 50%,#fff 50% 52%,var(--burg4) 52%)}
+</style></head><body>
+<div class="stars"></div>
+<div class="wrap">
+ <div class="partners"><img src="../public/assets/jccmaccabi-logo-white.webp" alt="JCC Maccabi Games"><span class="sep"></span><img src="../public/assets/marjcc-logo-white.webp" alt="MARJCC"></div>
+ <div class="crest"><img src="../public/assets/nmb-logo-white.webp" alt="NMB"></div>
+ <div class="kicker"><i></i><i class="r"></i>NORTH MIAMI BEACH<i class="r"></i><i></i></div>
+ <h1>Let's go <span class="nmb">NMB!</span></h1>
+ <div class="sub"><b>›</b> Road to Austin 2027</div>
+ <div class="tags"><span class="tag">JCC Maccabi Games</span><span class="tag">Austin, TX</span><span class="tag">July 25–30, 2027</span></div>
+
+ <div class="cta">Want to compete?</div>
+ <div class="cta2">Athletes ages 13–17 · Represent North Miami Beach in Austin</div>
+ <div class="sports"><span class="sport">Soccer</span><span class="sport">Basketball</span><span class="sport">Tennis</span><span class="sport">Swimming</span><span class="sport">Football</span></div>
+
+ <div class="bottom">
+  <div class="steps">
+   <h3>How it works</h3>
+   <ol>
+    <li><span class="n">1</span><div><b>Express interest</b> — fill out the interest form.</div></li>
+    <li><span class="n">2</span><div><b>Tryouts</b> — show your skills so coaches can place you.</div></li>
+    <li><span class="n">3</span><div><b>We confirm</b> — eligibility check and next steps for your family.</div></li>
+    <li><span class="n">4</span><div><b>Train &amp; gear up</b> — practices, uniforms and team prep.</div></li>
+    <li><span class="n">5</span><div><b>Austin!</b> — compete at the JCC Maccabi Games.</div></li>
+   </ol>
+  </div>
+  <div class="qr">
+   <div class="scan">Scan to <b>sign up</b></div>
+   <img src="qr-register.svg" alt="QR code to the interest form">
+   <div class="url">nmbteam.vercel.app</div>
+  </div>
+ </div>
+</div>
+<div class="contact">
+ <div><b>Questions?</b>Tomas Glasermann · Head of Delegation<br>tomasg@marjcc.org · Michael-Ann Russell JCC</div>
+ <div class="tagline">#NMBtoAustin <span>·</span> Let's go NMB!</div>
+</div>
+<div class="ribbon"></div>
+</body></html>
