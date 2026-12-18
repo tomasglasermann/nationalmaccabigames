@@ -1,0 +1,46 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+:root{--navy:#0b2a6b;--navy2:#071b47;--cyan:#22b8e8;--yellow:#ffe11a;}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1350px;overflow:hidden}
+body{font-family:'Inter',sans-serif;color:#fff;position:relative;
+ background:radial-gradient(900px 700px at 100% 0%, rgba(34,184,232,.45), transparent 60%),
+ radial-gradient(800px 700px at 0% 100%, rgba(34,184,232,.28), transparent 60%),
+ linear-gradient(170deg,var(--navy),var(--navy2));}
+.flakes{position:absolute;inset:0;opacity:.5;background-size:220px 220px;
+ background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cg fill='%23fff' fill-opacity='.16'%3E%3Ccircle cx='30' cy='40' r='3'/%3E%3Ccircle cx='150' cy='20' r='2'/%3E%3Ccircle cx='100' cy='120' r='4'/%3E%3Ccircle cx='190' cy='160' r='2.5'/%3E%3Ccircle cx='50' cy='190' r='2'/%3E%3C/g%3E%3C/svg%3E")}
+.wrap{position:absolute;inset:0;padding:70px 72px 0;display:flex;flex-direction:column;align-items:center;text-align:center}
+.logo{height:108px}
+h1{margin-top:26px;font-weight:900;font-style:italic;font-size:132px;line-height:.92;letter-spacing:-.035em;text-transform:uppercase}
+.pill{margin-top:20px;display:inline-block;background:var(--yellow);color:var(--navy2);font-weight:900;font-style:italic;font-size:64px;letter-spacing:.02em;text-transform:uppercase;padding:8px 48px 12px;transform:skewX(-8deg);border-radius:10px}
+.pill span{display:inline-block;transform:skewX(8deg)}
+.weeks{margin-top:44px;display:flex;gap:20px}
+.week{border:3px solid rgba(255,255,255,.85);border-radius:999px;padding:16px 34px;font-weight:800;font-size:32px;letter-spacing:.01em}
+.week b{color:var(--cyan);font-weight:900;margin-right:10px;text-transform:uppercase}
+.grid{margin-top:52px;width:100%;display:grid;grid-template-columns:repeat(6,1fr);gap:20px}
+.card{grid-column:span 2;background:rgba(255,255,255,.09);border:2px solid rgba(255,255,255,.16);border-radius:28px;padding:28px 16px 26px;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.card.wide{grid-column:span 3}
+.ic{font-family:'Noto Color Emoji';font-size:66px;line-height:1}
+.name{margin-top:14px;font-weight:900;font-style:italic;font-size:36px;line-height:1;text-transform:uppercase;letter-spacing:-.01em}
+.age{margin-top:10px;font-weight:600;font-size:24px;color:#c9dcf5}
+.tag{margin-top:10px;font-weight:800;font-size:18px;letter-spacing:.08em;text-transform:uppercase;color:var(--navy2);background:var(--yellow);border-radius:999px;padding:5px 14px}
+.ribbon{position:absolute;left:0;right:0;bottom:0;height:18px;background:linear-gradient(90deg,var(--cyan) 0 60%,var(--yellow) 60%)}
+</style></head><body>
+<div class="flakes"></div>
+<div class="wrap">
+ <img class="logo" src="../public/assets/marjcc-logo-white.png">
+ <h1>Winter Break</h1>
+ <div class="pill"><span>Mini Camps</span></div>
+ <div class="weeks">
+  <div class="week"><b>Week 1</b>Dec 21–24</div>
+  <div class="week"><b>Week 2</b>Dec 28–31</div>
+ </div>
+ <div class="grid">
+  <div class="card wide"><div class="ic">🚌</div><div class="name">JClub</div><div class="age">Kinder – 5th Grade</div></div>
+  <div class="card wide"><div class="ic">⚽</div><div class="name">Soccer by Palau</div></div>
+  <div class="card"><div class="ic">🤸</div><div class="name">Gymnastics</div><div class="age">Ages 5+</div></div>
+  <div class="card"><div class="ic">🏀</div><div class="name">Sports Academy</div><div class="age">Ages 4–7</div><div class="tag">Week 1 only</div></div>
+  <div class="card"><div class="ic">🎾</div><div class="name">Tennis</div><div class="age">Ages 5+</div></div>
+ </div>
+</div>
+<div class="ribbon"></div>
+</body></html>
